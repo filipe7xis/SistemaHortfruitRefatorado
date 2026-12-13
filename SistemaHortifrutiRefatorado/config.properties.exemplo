@@ -1,0 +1,3 @@
+db.url=jdbc:mysql://localhost:3306/sistemahortifruti
+db.usuario=root
+db.senha=sales5050.
