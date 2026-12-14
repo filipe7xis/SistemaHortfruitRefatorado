@@ -1,26 +1,32 @@
 package modelo;
 
 public class Venda {
-     private int id;
-   private String data;
-   private double valorTotal;
 
-   public Venda(int id, String data, double valorTotal) {
-      this.id = id;
-      this.data = data;
-      this.valorTotal = valorTotal;
-   }
+    private int id;
+    private String produto;
+    private int quantidade;
+    private double valorTotal;
 
-   public int getId() {
-      return this.id;
-   }
+    public Venda(int id, String produto, int quantidade, double valorTotal) {
+        this.id = id;
+        this.produto = produto;
+        this.quantidade = quantidade;
+        this.valorTotal = valorTotal;
+    }
 
-   public String getData() {
-      return this.data;
-   }
+    public int getId() {
+        return this.id;
+    }
 
-   public double getValorTotal() {
-      return this.valorTotal;
-   }
-    
+    public String getProduto() {
+        return this.produto;
+    }
+
+    public int getQuantidade() {
+        return this.quantidade;
+    }
+
+    public double getValorTotal() {
+        return this.valorTotal;
+    }
 }
